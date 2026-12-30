@@ -1,0 +1,12 @@
+{
+  "name": "YOUR BRAND",
+  "contactLine": "WhatsApp: add your number",
+  "logo": "",
+  "music": "",
+  "font": "Nirmala UI",
+  "accentColor": "#22C1F1",
+  "voice": { "model": "bulbul:v3", "speaker": "priya", "pace": 1.0 },
+  "imageModel": "gemini-3.1-flash-lite-image",
+  "imageStyle": "Bright, warm, semi-realistic digital illustration of everyday life in Ahmedabad, India. Vertical composition with calm space in the lower third. No text, letters, logos or watermarks.",
+  "character": "Meera, a fictional 20-year-old Indian college student with a shoulder-length black bob, round glasses, a yellow kurta and blue jeans"
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dashboard",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--port", "3100"],
+      "port": 3100
+    },
+    {
+      "name": "e2e",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["scripts/dev-e2e.mjs"],
+      "port": 3101
+    }
+  ]
+}

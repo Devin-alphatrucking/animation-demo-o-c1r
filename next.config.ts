@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
+// This is an internal, always-live data dashboard: every page reads the DB on
+// each request, so Cache Components / Partial Prefetching are left off.
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  serverExternalPackages: ["exceljs"],
   turbopack: {
     rules: {
       "*.css": {

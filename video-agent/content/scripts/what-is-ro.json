@@ -1,0 +1,32 @@
+{
+  "id": "what-is-ro",
+  "series": "Water science",
+  "language": "hi-IN",
+  "title": "RO आखिर है क्या?",
+  "caption": "RO यानी रिवर्स ऑस्मोसिस। हर घर को इसकी ज़रूरत हो, ऐसा नहीं है। पहले अपना पानी जाँचिए।",
+  "hashtags": ["#ROPurifier", "#WaterScience", "#TDS", "#Ahmedabad"],
+  "scenes": [
+    {
+      "say": "घर में R O लगा है, पर ये करता क्या है?",
+      "show": "RO करता क्या है?",
+      "image": "A curious young woman looks at a wall-mounted water purifier in a tidy Indian kitchen.",
+      "character": true
+    },
+    {
+      "say": "R O यानी रिवर्स ऑस्मोसिस। पानी को दबाव से एक बहुत बारीक झिल्ली के पार भेजा जाता है।",
+      "show": "RO = Reverse Osmosis",
+      "image": "A simple colourful diagram showing water being pushed by pressure through a fine membrane."
+    },
+    {
+      "say": "झिल्ली ज़्यादातर घुले नमक और कई अशुद्धियाँ रोक लेती है।",
+      "show": "झिल्ली रोकती है",
+      "image": "Close-up cartoon of a membrane holding back small particles while clean water drops pass through."
+    },
+    {
+      "say": "पर हर पानी को R O नहीं चाहिए। पहले जाँच, फिर फ़ैसला।",
+      "show": "पहले जाँच, फिर फ़ैसला",
+      "image": "She holds two different glasses of water and compares them thoughtfully at the kitchen table.",
+      "character": true
+    }
+  ]
+}

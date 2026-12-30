@@ -1,0 +1,39 @@
+{
+  "id": "girl-pg-salty-tea",
+  "series": "Girl story",
+  "language": "hi-IN",
+  "title": "PG की पहली सुबह और नमकीन चाय",
+  "caption": "चाय का स्वाद अजीब लगे तो पानी भी जाँचिए। आपके यहाँ पानी का स्वाद कैसा है? कमेंट में बताइए।",
+  "hashtags": ["#Ahmedabad", "#PGLife", "#PaniKiBaat", "#ROPurifier", "#TDS"],
+  "scenes": [
+    {
+      "say": "PG में पहली सुबह। मीरा ने चाय पी, और बोली, ये नमकीन क्यों है?",
+      "show": "चाय नमकीन क्यों?",
+      "image": "She makes a surprised face after sipping tea in a small shared kitchen in the morning.",
+      "character": true
+    },
+    {
+      "say": "चायपत्ती वही, चीनी वही। बदला था सिर्फ़ पानी।",
+      "show": "बदला था सिर्फ़ पानी",
+      "image": "She holds a glass of clear tap water up to the window and looks at it closely.",
+      "character": true
+    },
+    {
+      "say": "पानी साफ़ दिखता है, पर उसमें घुले नमक और खनिज आँखों से नहीं दिखते।",
+      "show": "घुले नमक दिखते नहीं",
+      "image": "A large glass of water in close-up with a magnified circle revealing tiny floating mineral particles."
+    },
+    {
+      "say": "इन्हें नापते हैं T D S से। और कीटाणुओं के लिए अलग जाँच होती है।",
+      "show": "TDS = घुले पदार्थ\nकीटाणु की जाँच अलग",
+      "image": "She looks at a small handheld water testing meter dipped in a glass, curious and thoughtful.",
+      "character": true
+    },
+    {
+      "say": "अपने पानी के बारे में पक्का नहीं हैं? जाँच के लिए हमें मैसेज कीजिए।",
+      "show": "पानी की जाँच करवाइए",
+      "image": "She smiles and types a message on her phone while sitting at the kitchen table.",
+      "character": true
+    }
+  ]
+}

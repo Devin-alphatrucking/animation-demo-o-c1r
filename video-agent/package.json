@@ -1,0 +1,12 @@
+{
+  "name": "ro-video-agent",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "make": "node src/cli.ts make",
+    "approve": "node src/cli.ts approve",
+    "status": "node src/cli.ts status",
+    "test": "node --test tests/agent.ts"
+  }
+}

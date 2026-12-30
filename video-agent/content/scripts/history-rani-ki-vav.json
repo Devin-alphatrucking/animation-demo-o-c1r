@@ -1,0 +1,30 @@
+{
+  "id": "history-rani-ki-vav",
+  "series": "History",
+  "language": "hi-IN",
+  "title": "रानी की वाव: पानी का महल",
+  "caption": "हमारे पूर्वज पानी की कितनी कद्र करते थे! क्या आपने रानी की वाव देखी है?",
+  "hashtags": ["#RaniKiVav", "#Patan", "#Gujarat", "#History", "#SaveWater"],
+  "scenes": [
+    {
+      "say": "क्या आप पानी के लिए एक महल बनाएँगे? गुजरात ने बनाया था।",
+      "show": "पानी के लिए महल?",
+      "image": "A grand ancient Indian stepwell with many carved stone terraces descending to water, golden morning light."
+    },
+    {
+      "say": "पाटण की रानी की वाव। ग्यारहवीं सदी की ये बावड़ी रानी उदयमती से जुड़ी है।",
+      "show": "रानी की वाव, पाटण\n11वीं सदी",
+      "image": "An Indian queen in 11th century dress stands at the top of an ornate carved stepwell, artist's imagination."
+    },
+    {
+      "say": "सीढ़ियाँ नीचे पानी तक जाती थीं, ताकि सूखे दिनों में भी पानी पहुँच में रहे।",
+      "show": "सूखे में भी पानी",
+      "image": "Women in traditional Gujarati clothing carry brass pots up the stone steps of an ancient stepwell."
+    },
+    {
+      "say": "आज पानी नल से आता है। क्या हम उसकी उतनी कद्र करते हैं?",
+      "show": "क्या आज हम कद्र करते हैं?",
+      "image": "A young woman fills a glass at a modern kitchen tap, with a faint reflection of an ancient stepwell behind her."
+    }
+  ]
+}

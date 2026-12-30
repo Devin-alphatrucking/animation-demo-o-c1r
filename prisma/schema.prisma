@@ -1,0 +1,179 @@
+// SQLite by default. For PostgreSQL change provider to "postgresql" and DATABASE_URL.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+/// The unique, merged business lead.
+model Business {
+  id                  String   @id @default(cuid())
+  name                String
+  normalizedName      String
+  primaryCategory     String?
+  ownerName           String?
+  primaryPhone        String?
+  alternatePhones     String   @default("[]") // JSON array of E.164 numbers
+  whatsapp            String?
+  address             String?
+  area                String?
+  queriedAreas        String   @default("[]") // JSON array: areas whose searches found it
+  website             String?
+  websiteDomain       String?
+  googlePlaceId       String?  @unique
+  googleMapsUrl       String?
+  justdialUrl         String?
+  googleRating        Float?
+  googleReviewCount   Int?
+  justdialRating      Float?
+  justdialReviewCount Int?
+  latitude            Float?
+  longitude           Float?
+  businessStatus      String?
+  sources             String   @default("[]") // JSON array of source names
+  firstSeenAt         DateTime @default(now())
+  lastSeenAt          DateTime @default(now())
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  phones     BusinessPhone[]
+  categories BusinessCategory[]
+  records    SourceRecord[]
+
+  @@index([normalizedName])
+  @@index([area])
+  @@index([websiteDomain])
+  @@index([primaryPhone])
+}
+
+model BusinessPhone {
+  id         String   @id @default(cuid())
+  phone      String
+  businessId String
+  business   Business @relation(fields: [businessId], references: [id], onDelete: Cascade)
+
+  @@unique([businessId, phone])
+  @@index([phone])
+}
+
+model BusinessCategory {
+  businessId String
+  category   String
+  business   Business @relation(fields: [businessId], references: [id], onDelete: Cascade)
+
+  @@id([businessId, category])
+  @@index([category])
+}
+
+/// The original listing exactly as a source returned it.
+model SourceRecord {
+  id            String   @id @default(cuid())
+  source        String // GOOGLE | JUSTDIAL | WEBSITE | IMPORT
+  sourceName    String? // e.g. directory name for IMPORT
+  externalId    String
+  listingUrl    String?
+  name          String
+  phones        String   @default("[]") // JSON array (E.164)
+  whatsapp      String?
+  ownerName     String?
+  address       String?
+  area          String?
+  queriedArea   String?
+  category      String? // our category id
+  sourceCategory String? // category text as the source states it
+  website       String?
+  rating        Float?
+  reviewCount   Int?
+  latitude      Float?
+  longitude     Float?
+  businessStatus String?
+  rawJson       String
+  matchReason   String?
+  matchScore    Float?
+  firstSeenAt   DateTime @default(now())
+  lastSeenAt    DateTime @default(now())
+  businessId    String?
+  business      Business? @relation(fields: [businessId], references: [id], onDelete: SetNull)
+  snapshots     RecordSnapshot[]
+
+  @@unique([source, externalId])
+  @@index([businessId])
+}
+
+/// Collection history: one row each time a source record is seen.
+model RecordSnapshot {
+  id             String       @id @default(cuid())
+  sourceRecordId String
+  sourceRecord   SourceRecord @relation(fields: [sourceRecordId], references: [id], onDelete: Cascade)
+  jobId          String?
+  rating         Float?
+  reviewCount    Int?
+  collectedAt    DateTime     @default(now())
+
+  @@index([sourceRecordId])
+}
+
+model PossibleDuplicate {
+  id          String   @id @default(cuid())
+  businessAId String
+  businessBId String
+  score       Float
+  reasons     String
+  status      String   @default("OPEN") // OPEN | MERGED | DISMISSED
+  createdAt   DateTime @default(now())
+
+  @@unique([businessAId, businessBId])
+  @@index([status])
+}
+
+model CollectionJob {
+  id           String    @id @default(cuid())
+  status       String    @default("QUEUED") // QUEUED | RUNNING | COMPLETED | FAILED | CANCELLED
+  areas        String // JSON array
+  categories   String // JSON array
+  sources      String // JSON array
+  limitPerTask Int       @default(60)
+  maxTotal     Int?
+  found        Int       @default(0)
+  created      Int       @default(0)
+  merged       Int       @default(0)
+  rejected     Int       @default(0)
+  errors       Int       @default(0)
+  createdAt    DateTime  @default(now())
+  startedAt    DateTime?
+  finishedAt   DateTime?
+  tasks        JobTask[]
+  logs         JobLog[]
+}
+
+model JobTask {
+  id        String        @id @default(cuid())
+  jobId     String
+  job       CollectionJob @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  source    String
+  area      String
+  category  String
+  status    String        @default("PENDING") // PENDING | RUNNING | DONE | FAILED | BLOCKED | SKIPPED
+  attempts  Int           @default(0)
+  pageToken String?
+  pages     Int           @default(0)
+  collected Int           @default(0)
+  error     String?
+  updatedAt DateTime      @updatedAt
+
+  @@index([jobId, status])
+}
+
+model JobLog {
+  id        String        @id @default(cuid())
+  jobId     String
+  job       CollectionJob @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  level     String // info | warn | error
+  message   String
+  createdAt DateTime      @default(now())
+
+  @@index([jobId, createdAt])
+}
