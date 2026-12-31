@@ -7,11 +7,14 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "
 export type Brand = {
   name: string;
   contactLine: string;
+  phone: string;
+  instagram: string;
   logo: string;
   music: string;
   font: string;
   accentColor: string;
   voice: { model: string; speaker: string; pace: number };
+  elevenLabs: { voiceId: string; model: string };
   imageModel: string;
   imageStyle: string;
   character: string;

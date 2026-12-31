@@ -1,0 +1,83 @@
+{
+  "title": "RO + Free Installation ऑफ़र",
+  "caption": "RO + Free Installation 💧 10 लीटर क्षमता\n✅ 10 लीटर टैंक\n✅ Multi-stage फ़िल्टर\n✅ ऑटो स्टार्ट/ऑफ़\n✅ Alkaline\n\n🔥 ऑफ़र क़ीमत: ₹6,400 (पहले ₹7,500) + फ़्री इंस्टॉलेशन\nअभी WhatsApp कीजिए 👇",
+  "hashtags": [
+    "#GurukrupaRO",
+    "#ROPurifier",
+    "#AlkalineRO",
+    "#Ahmedabad",
+    "#WaterPurifier",
+    "#ROOffer"
+  ],
+  "beats": [
+    {
+      "scene": "product",
+      "say": "बड़ा परिवार? देखिए, दस लीटर क्षमता वाला R O।",
+      "caption": [
+        "RO + Free Installation",
+        "10 लीटर"
+      ],
+      "seconds": 4,
+      "data": {
+        "name": "RO + Free Installation",
+        "litres": 10,
+        "body": "#c9d2da",
+        "trim": "#0b5e93",
+        "features": [
+          "10 लीटर टैंक",
+          "Multi-stage फ़िल्टर",
+          "ऑटो स्टार्ट/ऑफ़",
+          "Alkaline"
+        ],
+        "was": 7500,
+        "now": 6400
+      }
+    },
+    {
+      "scene": "features",
+      "say": "मल्टी स्टेज प्यूरिफ़िकेशन, और टैंक भरते ही अपने आप बंद।",
+      "caption": [
+        "देखिए",
+        "ख़ास बातें"
+      ],
+      "seconds": 5,
+      "data": {
+        "name": "RO + Free Installation",
+        "litres": 10,
+        "body": "#c9d2da",
+        "trim": "#0b5e93",
+        "features": [
+          "10 लीटर टैंक",
+          "Multi-stage फ़िल्टर",
+          "ऑटो स्टार्ट/ऑफ़",
+          "Alkaline"
+        ],
+        "was": 7500,
+        "now": 6400
+      }
+    },
+    {
+      "scene": "price",
+      "say": "ऑफ़र क़ीमत छह हज़ार चार सौ रुपये, फ़्री इंस्टॉलेशन के साथ। आज ही गुरुकृपा R O को व्हाट्सऐप कीजिए।",
+      "caption": [
+        "सिर्फ़ ₹6,400",
+        "फ़्री इंस्टॉलेशन"
+      ],
+      "seconds": 6,
+      "data": {
+        "name": "RO + Free Installation",
+        "litres": 10,
+        "body": "#c9d2da",
+        "trim": "#0b5e93",
+        "features": [
+          "10 लीटर टैंक",
+          "Multi-stage फ़िल्टर",
+          "ऑटो स्टार्ट/ऑफ़",
+          "Alkaline"
+        ],
+        "was": 7500,
+        "now": 6400
+      }
+    }
+  ]
+}

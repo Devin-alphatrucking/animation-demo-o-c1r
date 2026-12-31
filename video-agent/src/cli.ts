@@ -8,7 +8,7 @@ import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameS
 import path from "node:path";
 import { buildAss, type Timed } from "./captions.ts";
 import { loadBrand, loadEnv, ROOT, type Brand } from "./config.ts";
-import { picture, speak } from "./providers.ts";
+import { picture, speak, voiceService } from "./providers.ts";
 import { assemble, duration, renderScene, type Visual } from "./render.ts";
 import { checkClaims, parseScript, type Scene, type Script } from "./script.ts";
 
@@ -48,9 +48,9 @@ async function make(id: string, forceDraft: boolean): Promise<void> {
   if (claims.length) throw new Error(`Blocked by claim rules:\n  ${claims.join("\n  ")}`);
 
   const brand = loadBrand();
-  const sarvam = forceDraft ? undefined : process.env.SARVAM_API_KEY;
+  const service = forceDraft ? undefined : voiceService();
   const gemini = forceDraft ? undefined : process.env.GEMINI_API_KEY;
-  const draft = !sarvam || !gemini || brand.name === "YOUR BRAND";
+  const draft = !service || !gemini || brand.name === "YOUR BRAND";
 
   const work = path.join(ROOT, "output", "work", id);
   rmSync(work, { recursive: true, force: true });
@@ -60,7 +60,7 @@ async function make(id: string, forceDraft: boolean): Promise<void> {
   const timed: Timed[] = [];
   let clock = 0;
   for (const [i, scene] of script.scenes.entries()) {
-    const voice = sarvam ? await speak(scene.say, script.language, brand, sarvam) : null;
+    const voice = service ? await speak(scene.say, script.language, brand, service) : null;
     // Drafts have no voice, so estimate reading time.
     const spoken = voice ? await duration(voice, work) : Math.max(2.5, scene.say.length / 14);
     const clip = `scene-${i + 1}.mp4`;

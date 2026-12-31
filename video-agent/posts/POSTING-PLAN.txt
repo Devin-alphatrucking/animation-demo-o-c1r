@@ -1,0 +1,40 @@
+Gurukrupa RO - posting plan
+===========================
+
+Day            Folder              Topic
+Fri 1 Jan      01-bopal-water      Where does Bopal-Ghuma water come from?
+Sat 2 Jan      02-what-is-ro       What is RO?
+Sun 3 Jan      03-pg-salty-tea     PG girl's salty tea
+Mon 4 Jan      04-rani-ki-vav      Rani ki Vav history
+
+Tue 5 Jan      05-premium-alkaline-ro     8 L, offer Rs 6,000 (list 6,500)
+Wed 6 Jan      06-ro-free-installation    10 L, offer Rs 6,400 (list 7,500)
+Thu 7 Jan      07-alkaline-ro-system      8 L, offer Rs 6,200 (list 6,900)
+Fri 8 Jan      08-copper-alkaline-ro      10 L, offer Rs 6,400 (list 7,500)
+
+Sat 9 Jan      09-gujarat-less-rain       Less rain: test water, right RO, service
+Sun 10 Jan     10-normal-vs-alkaline      Comparison, price at the end
+Mon 11 Jan     11-ro-service              When to get the RO serviced
+Tue 12 Jan     12-reject-water            Reuse the RO reject water
+
+Wed 13 Jan     13-ai-is-everywhere        AI is everywhere, but you still need a purifier
+Thu 14 Jan     14-ai-cannot-service       AI will not service your RO
+Fri 15 Jan     15-ai-vs-technician        Robot versus technician
+Sat 16 Jan     16-meera-asks-ai           Meera asks AI about TDS
+
+Before posting 05-08: your website and banners still show the old, lower prices. Update them first.
+
+Suggested time: 7 to 9 pm (a starting guess; check your Instagram insights after two weeks).
+
+Each folder has:
+  video.mp4    upload as a Reel (Instagram + Facebook)
+  caption.txt  copy and paste as the caption
+  cover.jpg    choose as the cover picture
+
+How to post
+  1. Open Meta Business Suite and select your Facebook Page and Instagram account.
+  2. Create reel, upload video.mp4, paste caption.txt, set cover.jpg.
+  3. Schedule for the date above.
+  4. Turn on the "AI-generated" label if Instagram offers it for this post (the voice is AI).
+
+Before posting: use a paid ElevenLabs plan (the free plan appears not to allow business use).

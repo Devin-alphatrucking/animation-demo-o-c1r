@@ -39,7 +39,7 @@ export function buildAss(scenes: Timed[], brand: Brand, draft: boolean): string 
     style("Caption", 78, "&H00FFFFFF", 2, 460, 1),
     style("Brand", 46, assColor(brand.accentColor), 8, 120, 1),
     style("Contact", 44, "&H00FFFFFF", 2, 340, 1),
-    style("Draft", 90, "&H000000FF", 5, 0, 1),
+    style("Draft", 40, "&H000000FF", 8, 200, 1),
     "",
     "[Events]",
     "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",

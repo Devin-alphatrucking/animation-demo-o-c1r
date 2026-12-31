@@ -1,0 +1,83 @@
+{
+  "title": "Alkaline RO System ऑफ़र",
+  "caption": "Alkaline RO System 💧 8 लीटर क्षमता\n✅ RO मेम्ब्रेन\n✅ Sediment + Carbon\n✅ B12 मिनरल\n✅ ऑटो स्टार्ट/ऑफ़\n\n🔥 ऑफ़र क़ीमत: ₹6,200 (पहले ₹6,900) + फ़्री इंस्टॉलेशन\nअभी WhatsApp कीजिए 👇",
+  "hashtags": [
+    "#GurukrupaRO",
+    "#ROPurifier",
+    "#AlkalineRO",
+    "#Ahmedabad",
+    "#WaterPurifier",
+    "#ROOffer"
+  ],
+  "beats": [
+    {
+      "scene": "product",
+      "say": "कम क़ीमत, ज़्यादा काम। अल्कलाइन R O सिस्टम, आठ लीटर।",
+      "caption": [
+        "Alkaline RO System",
+        "8 लीटर"
+      ],
+      "seconds": 4,
+      "data": {
+        "name": "Alkaline RO System",
+        "litres": 8,
+        "body": "#2f3b46",
+        "trim": "#4cc36b",
+        "features": [
+          "RO मेम्ब्रेन",
+          "Sediment + Carbon",
+          "B12 मिनरल",
+          "ऑटो स्टार्ट/ऑफ़"
+        ],
+        "was": 6900,
+        "now": 6200
+      }
+    },
+    {
+      "scene": "features",
+      "say": "R O मेम्ब्रेन, सेडिमेंट और कार्बन फ़िल्टर, और ऑटो स्टार्ट ऑफ़।",
+      "caption": [
+        "देखिए",
+        "ख़ास बातें"
+      ],
+      "seconds": 5,
+      "data": {
+        "name": "Alkaline RO System",
+        "litres": 8,
+        "body": "#2f3b46",
+        "trim": "#4cc36b",
+        "features": [
+          "RO मेम्ब्रेन",
+          "Sediment + Carbon",
+          "B12 मिनरल",
+          "ऑटो स्टार्ट/ऑफ़"
+        ],
+        "was": 6900,
+        "now": 6200
+      }
+    },
+    {
+      "scene": "price",
+      "say": "ऑफ़र क़ीमत छह हज़ार दो सौ रुपये, फ़्री इंस्टॉलेशन के साथ। आज ही गुरुकृपा R O को व्हाट्सऐप कीजिए।",
+      "caption": [
+        "सिर्फ़ ₹6,200",
+        "फ़्री इंस्टॉलेशन"
+      ],
+      "seconds": 6,
+      "data": {
+        "name": "Alkaline RO System",
+        "litres": 8,
+        "body": "#2f3b46",
+        "trim": "#4cc36b",
+        "features": [
+          "RO मेम्ब्रेन",
+          "Sediment + Carbon",
+          "B12 मिनरल",
+          "ऑटो स्टार्ट/ऑफ़"
+        ],
+        "was": 6900,
+        "now": 6200
+      }
+    }
+  ]
+}

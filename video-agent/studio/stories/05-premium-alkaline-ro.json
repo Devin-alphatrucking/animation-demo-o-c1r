@@ -1,0 +1,83 @@
+{
+  "title": "Premium Alkaline RO ऑफ़र",
+  "caption": "Premium Alkaline RO 💧 8 लीटर क्षमता\n✅ Alkaline सिस्टम\n✅ TDS सपोर्ट\n✅ मॉडर्न डिज़ाइन\n✅ 8 लीटर टैंक\n\n🔥 ऑफ़र क़ीमत: ₹6,000 (पहले ₹6,500) + फ़्री इंस्टॉलेशन\nअभी WhatsApp कीजिए 👇",
+  "hashtags": [
+    "#GurukrupaRO",
+    "#ROPurifier",
+    "#AlkalineRO",
+    "#Ahmedabad",
+    "#WaterPurifier",
+    "#ROOffer"
+  ],
+  "beats": [
+    {
+      "scene": "product",
+      "say": "घर के लिए नया R O चाहिए? देखिए, प्रीमियम अल्कलाइन R O, आठ लीटर क्षमता।",
+      "caption": [
+        "Premium Alkaline RO",
+        "8 लीटर"
+      ],
+      "seconds": 4,
+      "data": {
+        "name": "Premium Alkaline RO",
+        "litres": 8,
+        "body": "#59626d",
+        "trim": "#22c1f1",
+        "features": [
+          "Alkaline सिस्टम",
+          "TDS सपोर्ट",
+          "मॉडर्न डिज़ाइन",
+          "8 लीटर टैंक"
+        ],
+        "was": 6500,
+        "now": 6000
+      }
+    },
+    {
+      "scene": "features",
+      "say": "इसमें अल्कलाइन सिस्टम है, और मॉडर्न डिज़ाइन, जो हर किचन में जँचे।",
+      "caption": [
+        "देखिए",
+        "ख़ास बातें"
+      ],
+      "seconds": 5,
+      "data": {
+        "name": "Premium Alkaline RO",
+        "litres": 8,
+        "body": "#59626d",
+        "trim": "#22c1f1",
+        "features": [
+          "Alkaline सिस्टम",
+          "TDS सपोर्ट",
+          "मॉडर्न डिज़ाइन",
+          "8 लीटर टैंक"
+        ],
+        "was": 6500,
+        "now": 6000
+      }
+    },
+    {
+      "scene": "price",
+      "say": "ऑफ़र क़ीमत सिर्फ़ छह हज़ार रुपये, फ़्री इंस्टॉलेशन के साथ। आज ही गुरुकृपा R O को व्हाट्सऐप कीजिए।",
+      "caption": [
+        "सिर्फ़ ₹6,000",
+        "फ़्री इंस्टॉलेशन"
+      ],
+      "seconds": 6,
+      "data": {
+        "name": "Premium Alkaline RO",
+        "litres": 8,
+        "body": "#59626d",
+        "trim": "#22c1f1",
+        "features": [
+          "Alkaline सिस्टम",
+          "TDS सपोर्ट",
+          "मॉडर्न डिज़ाइन",
+          "8 लीटर टैंक"
+        ],
+        "was": 6500,
+        "now": 6000
+      }
+    }
+  ]
+}

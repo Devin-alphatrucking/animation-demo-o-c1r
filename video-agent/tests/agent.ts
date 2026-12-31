@@ -4,6 +4,7 @@ import path from "node:path";
 import { test } from "node:test";
 import { assColor, assTime, buildAss } from "../src/captions.ts";
 import { loadBrand, ROOT } from "../src/config.ts";
+import { voiceService } from "../src/providers.ts";
 import { checkClaims, parseScript } from "../src/script.ts";
 
 const dir = path.join(ROOT, "content", "scripts");
@@ -41,4 +42,10 @@ test("subtitle times and colours use ASS formats, and drafts are stamped", () =>
   const final = buildAss(scenes, loadBrand(), false);
   assert.doesNotMatch(final, /DRAFT/);
   assert.match(final, /a\\Nb x/);
+});
+
+test("ElevenLabs is used when its key is set, otherwise Sarvam", () => {
+  assert.equal(voiceService({ ELEVENLABS_API_KEY: "a", SARVAM_API_KEY: "b" })?.name, "elevenlabs");
+  assert.equal(voiceService({ ELEVENLABS_API_KEY: "", SARVAM_API_KEY: "b" })?.name, "sarvam");
+  assert.equal(voiceService({}), undefined);
 });

@@ -7,10 +7,16 @@ It does not post by itself yet. Full plan: [../docs/VIDEO_AGENT_PLAN.md](../docs
 
 Needs Node.js 24+ and FFmpeg (`winget install Gyan.FFmpeg`). No npm packages.
 
-1. Copy `.env.example` to `.env` and add your Sarvam and Gemini API keys.
+1. Copy `.env.example` to `.env` and add a voice key (ElevenLabs or Sarvam) and a Gemini key.
 2. Put your brand name and contact line in `brand.json`. Logo and music are optional file paths such as
    `assets/logo.png`. Use only music you are licensed to use for business.
 3. Put real photos and phone clips in `assets/photos/`.
+
+## Animated cartoon videos
+
+`node studio/render.ts 01-bopal-water` draws every frame in headless Edge (`studio/scene.js`) and writes
+`posts/01-bopal-water/` (video, caption, cover). Stories are in `studio/stories/`. Voice is added when the ElevenLabs or
+Sarvam account has credits; otherwise the video has original music and effects only. Each new topic needs its own scenes.
 
 ## Daily use
 

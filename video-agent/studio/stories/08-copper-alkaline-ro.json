@@ -1,0 +1,86 @@
+{
+  "title": "Copper + Alkaline RO ऑफ़र",
+  "caption": "Copper + Alkaline RO 💧 10 लीटर क्षमता\n✅ RO + Copper\n✅ Alkaline + B12\n✅ Fully ऑटोमैटिक\n✅ 10 लीटर टैंक\n\n🔥 ऑफ़र क़ीमत: ₹6,400 (पहले ₹7,500) + फ़्री इंस्टॉलेशन\nअभी WhatsApp कीजिए 👇",
+  "hashtags": [
+    "#GurukrupaRO",
+    "#ROPurifier",
+    "#AlkalineRO",
+    "#Ahmedabad",
+    "#WaterPurifier",
+    "#ROOffer"
+  ],
+  "beats": [
+    {
+      "scene": "product",
+      "say": "कॉपर और अल्कलाइन, दोनों एक साथ। दस लीटर वाला R O।",
+      "caption": [
+        "Copper + Alkaline RO",
+        "10 लीटर"
+      ],
+      "seconds": 4,
+      "data": {
+        "name": "Copper + Alkaline RO",
+        "litres": 10,
+        "body": "#1c2128",
+        "trim": "#c8742f",
+        "copper": true,
+        "features": [
+          "RO + Copper",
+          "Alkaline + B12",
+          "Fully ऑटोमैटिक",
+          "10 लीटर टैंक"
+        ],
+        "was": 7500,
+        "now": 6400
+      }
+    },
+    {
+      "scene": "features",
+      "say": "R O के साथ कॉपर, अल्कलाइन और बी ट्वेल्व मिनरल कार्ट्रिज, पूरी तरह ऑटोमैटिक।",
+      "caption": [
+        "देखिए",
+        "ख़ास बातें"
+      ],
+      "seconds": 5,
+      "data": {
+        "name": "Copper + Alkaline RO",
+        "litres": 10,
+        "body": "#1c2128",
+        "trim": "#c8742f",
+        "copper": true,
+        "features": [
+          "RO + Copper",
+          "Alkaline + B12",
+          "Fully ऑटोमैटिक",
+          "10 लीटर टैंक"
+        ],
+        "was": 7500,
+        "now": 6400
+      }
+    },
+    {
+      "scene": "price",
+      "say": "ऑफ़र क़ीमत छह हज़ार चार सौ रुपये, फ़्री इंस्टॉलेशन के साथ। आज ही गुरुकृपा R O को व्हाट्सऐप कीजिए।",
+      "caption": [
+        "सिर्फ़ ₹6,400",
+        "फ़्री इंस्टॉलेशन"
+      ],
+      "seconds": 6,
+      "data": {
+        "name": "Copper + Alkaline RO",
+        "litres": 10,
+        "body": "#1c2128",
+        "trim": "#c8742f",
+        "copper": true,
+        "features": [
+          "RO + Copper",
+          "Alkaline + B12",
+          "Fully ऑटोमैटिक",
+          "10 लीटर टैंक"
+        ],
+        "was": 7500,
+        "now": 6400
+      }
+    }
+  ]
+}
